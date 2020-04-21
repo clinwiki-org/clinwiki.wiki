@@ -1,7 +1,10 @@
 # Initial Subsite theming documentation:
 
+### New theme (needs updating).
 {"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#4889BF"} 
 
+### Original Theme
+{"primaryColor":"#55B88D","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#666", "sideBarColor":"#4d5863", "primaryAltColor":"#8bb7a4"}
 
 ## Button & sidebar
 These attributes on the left (below) are the variables we currently have mapped in our theme. The values on the right are the colors we are currently mapping to them from our theme object. More on that below and how it will most likely want to change and have more of a 1:1 with some components that you may want more granular control over. :  
