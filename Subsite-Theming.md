@@ -9,61 +9,61 @@
 ## Button & sidebar
 These attributes on the left (below) are the variables we currently have mapped in our theme. The values on the right are the colors we are currently mapping to them from our theme object. More on that below and how it will most likely want to change and have more of a 1:1 with some components that you may want more granular control over. :  
 
-{
-       button: colors.primaryColor,
-       buttonSecondary: colors.secondaryColor,
-       sorterColor: colors.primaryColor,
-       backgroundColor: colors.backgroundColor,
-       authHeader: {
-         headerBackground: colors.primaryColor,
-         font: colors.lightTextColor,
-         hoverFont: colors.secondaryTextColor,
-         logoFont: '#fff',
-       },
-       authPage: {
-         signInLinks: colors.lightTextColor,
-         signInLinksHover: colors.secondaryTextColor
-       },
-       authButton: {
-         button: colors.secondaryColor,
-         buttonFont: '#fff',
-         buttonHover: '#e6e6e6',
-         buttonBorderHover: '#adadad',
-         lightTextColor: '#fff',
-       },
-       aggSideBar: {
-         sideBarBackground: colors.secondaryColor,
-         sideBarFont: '#bac5d0',
-         sideBarFontHover: '#fff',
-         sideBarTitleFont: '#fff',
-       },
-       crumbsBar: {
-         containerBackground: '#f2f2f2',
-         containerFont: '#333',
-         filterBarBackground: 'rgba(85, 184, 141, 0.5)',
-       },
-       crumbs: {
-         crumbBackground: colors.primaryColor,
-         crumbFont: '#fff',
-       },
-       searchResults: {
-         resultsHeaderBackground: colors.primaryColor,
-         resultsRowHighlight: colors.primaryAltColor,
-         resultsPaginationButtons: colors.primaryColor,
-       },
-       presearch: {
-         presearchHeaders: colors.primaryColor,
-       },
-       studyPage: {
-         sectionBorderColor: colors.primaryColor,
-         reviewStarColor: colors.primaryColor,
-       },
-       mapSection: {
-         markerFontColor: colors.primaryColor,
-         markerBorderColor: colors.secondaryColor,
-         facilityCardColor: colors.primaryColor,
-       },
-     };
+`{`
+       `button: colors.primaryColor,`
+       `buttonSecondary: colors.secondaryColor,`
+       `sorterColor: colors.primaryColor,`
+       `backgroundColor: colors.backgroundColor,`
+       `authHeader: {`
+         `headerBackground: colors.primaryColor,`
+         `font: colors.lightTextColor,`
+         `hoverFont: colors.secondaryTextColor,`
+         `logoFont: '#fff',`
+       `},`
+       `authPage: {`
+         `signInLinks: colors.lightTextColor,`
+         `signInLinksHover: colors.secondaryTextColor`
+       `},`
+       `authButton: {`
+         `button: colors.secondaryColor,`
+         `buttonFont: '#fff',`
+         `buttonHover: '#e6e6e6',`
+         `buttonBorderHover: '#adadad',`
+         `lightTextColor: '#fff',`
+       `},`
+       `aggSideBar: {`
+         `sideBarBackground: colors.secondaryColor,`
+         `sideBarFont: '#bac5d0',`
+         `sideBarFontHover: '#fff',`
+         `sideBarTitleFont: '#fff',`
+       `},`
+       `crumbsBar: {`
+         `containerBackground: '#f2f2f2',`
+         `containerFont: '#333',`
+         `filterBarBackground: 'rgba(85, 184, 141, 0.5)',`
+       `},`
+       `crumbs: {`
+         `crumbBackground: colors.primaryColor,`
+         `crumbFont: '#fff',`
+       `},`
+       `searchResults: {`
+         `resultsHeaderBackground: colors.primaryColor,`
+         `resultsRowHighlight: colors.primaryAltColor,`
+         `resultsPaginationButtons: colors.primaryColor,`
+       `},`
+       `presearch: {`
+         `presearchHeaders: colors.primaryColor,`
+       `},`
+       `studyPage: {`
+         `sectionBorderColor: colors.primaryColor,`
+         `reviewStarColor: colors.primaryColor,`
+       `},`
+       `mapSection: {`
+         `markerFontColor: colors.primaryColor,`
+         `markerBorderColor: colors.secondaryColor,`
+         `facilityCardColor: colors.primaryColor,`
+       `},`
+     `};`
 
 
 
