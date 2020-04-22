@@ -1,7 +1,7 @@
 # Initial Subsite theming documentation:
 
 ### New theme (once you guys sign off on this we should udpate the db to make whatever this value is, the default value).
-{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#5786AD", "authHeaderColor":"#5786AD"}
+{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#5786AD", "authHeaderColor":"#5786AD", "sideBarColor": "333"} 
 
 ### Original Theme
 {"primaryColor":"#55B88D","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#666", "sideBarColor":"#4d5863", "primaryAltColor":"#8bb7a4"}
@@ -73,8 +73,7 @@ These attributes on the left (below) are the variables we currently have mapped 
 The current default theme on experimental is outdated. 
 But below is something you can use that is mapped to how we have the vars set currently in case you get json errors and want to revert back. All attributes adn values need to be in quotations with commas after the values and colons between attr and value. 
 
-
-{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#4889BF"} 
+{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#5786AD", "authHeaderColor":"#5786AD", "sideBarColor": "333"} 
   
 thisTheme = {
        primaryColor: '#6BA5D6',
