@@ -1,7 +1,7 @@
 # Initial Subsite theming documentation:
 
-### New theme (needs updating).
-{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#4889BF"} 
+### New theme (once you guys sign off on this we should udpate the db to make whatever this value is, the default value).
+{"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#5786AD", "authHeaderColor":"#5786AD"}
 
 ### Original Theme
 {"primaryColor":"#55B88D","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#666", "sideBarColor":"#4d5863", "primaryAltColor":"#8bb7a4"}
