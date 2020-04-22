@@ -12,6 +12,10 @@ Typically a subsite is used for a specific disease area so the facets, subsearch
 ## Configuring
 ### Search Views
 * Facet Bar
+* * Text
+* * Stars
+* * Date Range
+* * Number Range
 * Autosuggest
 * Presearch
 * Results
