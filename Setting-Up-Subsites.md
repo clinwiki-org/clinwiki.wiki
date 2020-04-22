@@ -12,10 +12,10 @@ Typically a subsite is used for a specific disease area so the facets, subsearch
 ## Configuring
 ### Search Views
 * Facet Bar
-* * Text
-* * Stars
-* * Date Range
-* * Number Range
+* * Text - default checkbox list facet bar
+* * Stars - special checkbox list for reviews
+* * Date Range - date range allows filtering range, inclusive of entered values - standard date inputs for start and end of range
+* * Number Range - special number range filter for numeric crowd fields - start and end of range is inclusive, ignores missing or non-number values
 * Autosuggest
 * Presearch
 * Results
