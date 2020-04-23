@@ -87,23 +87,23 @@ thisTheme = {
 ## Future Use
 
 We can easily make the theme more granular like below vs what we have right now which relies more on primaryColor, secondaryColor, etc. Probably best set up is a nice medium of the two. 
-{
-       button: colors: colors.buttonColor,
-       buttonSecondary: colors.buttonSecondary
-       sorterColor: colors.sorterColor
-       backgroundColor: colors.backgroundColor,
-       authHeader: {
-         headerBackground: colors.authHeaderBackground,
-         font: colors.lightTextColor,
-         hoverFont: colors.secondaryTextColor,
-       },
-       authPage: {
-         signInLinks: colors.lightTextColor,
-         signInLinksHover: colors.secondaryTextColor
-       },
-       authButton: {
-         button: colors.buttonColor,
-       }
+`{`
+       `button: colors: colors.buttonColor,`
+       `buttonSecondary: colors.buttonSecondary`
+       `sorterColor: colors.sorterColor`
+       `backgroundColor: colors.backgroundColor,`
+       `authHeader: {`
+         `headerBackground: colors.authHeaderBackground,`
+         `font: colors.lightTextColor,`
+         `hoverFont: colors.secondaryTextColor,`
+       `},`
+       `authPage: {`
+         `signInLinks: colors.lightTextColor,`
+         `signInLinksHover: colors.secondaryTextColor`
+       `},`
+       `authButton: {`
+         `button: colors.buttonColor,`
+       `}`
 
 
-}
+`}`
