@@ -1,6 +1,6 @@
 # Initial Subsite theming documentation:
 
-### New theme (once you guys sign off on this we should udpate the db to make whatever this value is, the default value).
+### New default blue theme (once you guys sign off on this we should udpate the db to make whatever this value is, the default value).
 {"primaryColor":"#6BA5D6","secondaryColor":"#1b2a38","lightTextColor":"#eee","secondaryTextColor":"#333", "backgroundColor":"#4D5863","primaryAltColor":"#5786AD", "authHeaderColor":"#5786AD", "sideBarColor": "333"} 
 
 ### Original Theme
