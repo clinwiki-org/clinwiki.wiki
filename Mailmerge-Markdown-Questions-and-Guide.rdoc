@@ -11,3 +11,10 @@ Open Questions:
 
 * tables don't seem to honor spacing, do we need to use &nbsp?
 
+Functions needed:
+* Is there a toolkit of text manipulation functions that we could adopt in full?
+* Date - convert date formats to display type, month/year, date between
+* Text - truncate, format
+* For text truncate - based on length or maximum number of lines - ideally having an elipse image that displays the full content on mouse over and/or expands the full text on click (could be done with html?
+* Dependencies - find/replace values, only display field if value is equal to something or blank/null/missing
+
