@@ -1,8 +1,8 @@
 Guide to a template of Markdown for card view and study page:
 
-### Islands:
+=== Islands:
 Islands are a block of other react code that can be inserted. 
-#### Current Islands supported are:
+==== Current Islands supported are:
 * <Workflow></Workflow>  
 * <Facility></Facility>  
 * <Wikipage></Wikipage>  
@@ -11,8 +11,8 @@ Islands are a block of other react code that can be inserted.
 * <Reactions></Reactions>  
 * <Reviews></Reviews>  
 
-### Other:
-#### Querystring  
+===Other:
+==== Querystring  
 * {{querystring ALL}} will insert the entire current querystring  
 * {{querystring <nanme>}} will insert the value of the querystring parameter (ie for a querystring "/study/NCTID?sv=default&hash=kdhsykx" {{querystring hash}} will insert value "kdhsykx" in mailmerge )  
 
