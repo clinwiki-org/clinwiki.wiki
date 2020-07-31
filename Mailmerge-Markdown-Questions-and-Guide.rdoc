@@ -5,7 +5,7 @@ Islands are a block of other react code that can be inserted.
 ==== Current Islands supported are:
 * <Workflow></Workflow>  
 * <Facility></Facility>  
-* <Wikipage></Wikipage>  
+* <Wikipage name=WF_Name></Wikipage>  
 * <Navigation></Navigation>  
 * <Back></Back>  
 * <Reactions></Reactions>  
