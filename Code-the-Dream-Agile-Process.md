@@ -1,8 +1,8 @@
 # CtD Agile Process
 
 ## Team:
-* Tom (Product Owner)
 * Rod (Product Owner/PM)
+* Tom (co-product owner)
 * Brian (TypeScript)
 * Tony (Rail)
 
@@ -29,4 +29,4 @@ CtD Slack Channel is primarily for communication with product owners/PM. Will sc
 * Update Github Projects (make sure labeling is correct, make sure we differentiate between epics and stories)
 * Discuss how we will write tickets. Includes story points, defining epics/stories/spikes/bugs (team)
 * Finalize value slicing and social contract and DoD artifacts (team)
-* Finalize how requirements are passed from Willy to Tickets (Rod/Tom/Mike)
+* Finalize how requirements are passed from client to Tickets (Rod/Tom/Mike)
