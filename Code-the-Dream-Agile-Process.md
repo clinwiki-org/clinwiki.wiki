@@ -6,6 +6,8 @@
 * Brian (TypeScript)
 * Tony (Rail)
 
+## [Project Board](https://github.com/clinwiki-org/clinwiki/projects/6)
+
 ## Sprints: 
 1 Week
 Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning of new sprint. 
