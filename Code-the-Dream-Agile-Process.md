@@ -1,5 +1,4 @@
 # CtD Agile Process
-Aiming to be fully into this process by 
 
 ## Team:
 * Tom (Product Owner)
