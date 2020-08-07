@@ -1,12 +1,11 @@
 # CtD Agile Process
+### [Project Board](https://github.com/clinwiki-org/clinwiki/projects/6)
 
 ## Team:
 * Rod (Product Owner/PM)
 * Tom (co-product owner)
 * Brian (TypeScript)
 * Tony (Rail)
-
-## [Project Board](https://github.com/clinwiki-org/clinwiki/projects/6)
 
 ## Sprints: 
 1 Week
