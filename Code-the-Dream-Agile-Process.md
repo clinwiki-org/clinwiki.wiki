@@ -14,7 +14,7 @@ Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning 
 ## Ceremonies:
 * Standup -  10am M, W, Th, Friday
 * Backlog Pre-refinement - 10:15am (as needed)
-* Backlog Refinement - 11:00am-12pm 
+* Backlog Refinement - Monday 11:00am-12pm 
 * Sprint Planning - Tuesday 10:45am - 11:15am
 * Sprint Review - Monday 4:45pm
 * Retros - Tuesday Morning. 10am-10:45
