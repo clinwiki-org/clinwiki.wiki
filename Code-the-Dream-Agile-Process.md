@@ -16,6 +16,10 @@ Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning 
 * Backlog Pre-refinement - 10:15am (as needed)
 * Backlog Refinement - Monday 11:00am-12pm 
 * Sprint Planning - Tuesday 10:45am - 11:15am
+
+
+## PR Process 
+ Generally speaking PRs should be made for each ticket and be linked to issue and mention in the name. 
 * Sprint Review - Monday 4:45pm
 * Retros - Tuesday Morning. 10am-10:45
 
