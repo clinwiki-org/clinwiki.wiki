@@ -18,6 +18,7 @@ Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning 
 * Sprint Planning - Tuesday 10:45am - 11:15am
 
 
+
 ## PR Process 
  Generally speaking PRs should be made for each ticket and be linked to issue and mention in the name. 
 * Sprint Review - Monday 4:45pm
@@ -26,6 +27,10 @@ Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning 
 ## Communication 
 
 CtD Slack Channel is primarily for communication with product owners/PM. Will schedule slack calls with devs as needed for clarification, etc and discussions on tickets but final ticket requirements and implementation should always live on the github ticket
+
+## Epics
+
+Epics are special tickets that have their own column and their own column for done. They can consist of groups of tasks, stories, and spikes, and will reference groups of tickets within them by #. They describe larger functionality. "As a user i want to have a favorites list." This would/cound consist of multiple tickets: "#111 as a user i want to add a study to my favorites list from a study page so that i can view my favorites later. #112 as a user i want to be able to view and edit my favorites list via my profie page., etc"
 
 ## How we write tickets
 
@@ -40,6 +45,7 @@ CtD Slack Channel is primarily for communication with product owners/PM. Will sc
 * Story Points
 * Description
 * Acceptance Criteria 
+* Assigned To
 
 ## Action Items before full implementation
 
