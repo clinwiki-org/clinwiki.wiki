@@ -27,6 +27,19 @@ Cadence: Monday 5pm end of previous sprint. Tuesday after Planning is beginning 
 
 CtD Slack Channel is primarily for communication with product owners/PM. Will schedule slack calls with devs as needed for clarification, etc and discussions on tickets but final ticket requirements and implementation should always live on the github ticket
 
+## How we write tickets
+
+### types of tickets
+*stories - User focused. "as a user i need this so i can do this."
+*tasks - Non-user focused. Usually more backend focused.  "add a row to the database, change schema, create reusable component. Add X to nesting"
+*bugs - this feature is broken and needs to be fixed (Screenshots and how to reproduce if possible)
+*spike - developer needs x amount of time to decide best way to do X. 
+
+#### Tickets consist of
+* Type
+* Story Points
+* Description
+* Acceptance Criteria 
 
 ## Action Items before full implementation
 
