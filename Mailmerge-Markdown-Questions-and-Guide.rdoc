@@ -3,7 +3,7 @@ Guide to a template of Markdown for card view and study page:
 === Islands:
 Islands are a block of other react code that can be inserted. 
 ==== Current Islands supported are:
-* <Workflow></Workflow>  (to show a specific workflow, use the name="WF_ALS1" for example (<Workflow name="WF_ALS1">,/Workflow>
+* <Workflow></Workflow>  (to show a specific workflow, use the name="WF_ALS1" for example (<Workflow name="WF_ALS1"></Workflow>)
 * <Facility></Facility>  
 * <Wikipage name=WF_Name></Wikipage>  
 * <Navigation></Navigation>  
