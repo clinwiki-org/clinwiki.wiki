@@ -31,7 +31,7 @@ Open Questions:
 Functions needed:
 * Is there a toolkit of text manipulation functions that we could adopt in full?
 * Date - convert date formats to display type, month/year, date between
-* Text - truncate, format
+* Text - truncate, format, Replace (eg convert from true/false to yes/no)
 * For text truncate - based on length or maximum number of lines - ideally having an elipse image that displays the full content on mouse over and/or expands the full text on click (could be done with html?
 * Dependencies - find/replace values, only display field if value is equal to something or blank/null/missing
 * Relative Reference and pointing to other parts of the site - how to link to the intervention page or to a search result and add a value to the search criteria (but possibly maintain values in the has from the url)
