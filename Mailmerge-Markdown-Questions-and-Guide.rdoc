@@ -34,7 +34,7 @@ Functions needed:
 * Date - convert date formats to display type, month/year, date between
 * Text - truncate (((*left*)), right), format, Replace (eg convert from true/false to yes/no)
 * For text truncate - based on length or maximum number of lines - ideally having an elipse image that displays the full content on mouse over and/or expands the full text on click (could be done with html?
-* Dependencies - ((*find and replace values*)) - ideally allow specifying an array and documenting a processing order (ie if replacing "recruiting" and "not yet recruiting" - confirm order/options to specify to get correct behavior
+* Dependencies ((*find-and-replace-values*)) - ideally allow specifying an array and documenting a processing order (ie if replacing "recruiting" and "not yet recruiting" - confirm order/options to specify to get correct behavior
 * ((*if*))  only display field and related text if value is equal to something or blank/null/missing (ie if we want to show "(Completion Date: 1/1/2020)" - function should allow specifying that it should only show this block of content if the value of {{completiondate}} is present.
 * Relative Reference and pointing to other parts of the site - how to link to the intervention page or to a search result and add a value to the search criteria (but possibly maintain values in the has from the url)
 * Creating link from a whole row instead of link to a text within a row
