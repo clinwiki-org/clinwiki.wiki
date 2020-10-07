@@ -15,6 +15,7 @@ Islands are a block of other react code that can be inserted.
 ==== Querystring  
 * {{querystring ALL}} will insert the entire current querystring  
 * {{querystring <name>}} will insert the value of the querystring parameter (ie for a querystring "/study/NCTID?sv=default&hash=kdhsykx" {{querystring hash}} will insert value "kdhsykx" in mailmerge )  
+Current supported values are: "hash", "siteURL", "pageURL"
 
 
 
@@ -31,9 +32,9 @@ Open Questions:
 Functions needed:
 * Is there a toolkit of text manipulation functions that we could adopt in full?
 * Date - convert date formats to display type, month/year, date between
-* Text - truncate, format, Replace (eg convert from true/false to yes/no)
+* Text - truncate (**left**, right), format, Replace (eg convert from true/false to yes/no)
 * For text truncate - based on length or maximum number of lines - ideally having an elipse image that displays the full content on mouse over and/or expands the full text on click (could be done with html?
-* Dependencies - find/replace values, only display field if value is equal to something or blank/null/missing
+* Dependencies - **find/replace values**, **if**only display field and related text if value is equal to something or blank/null/missing (ie if we want to show "(Completion Date: 1/1/2020)" - function should allow specifying that it should only show this block of content if the value of {{completiondate}} is present.
 * Relative Reference and pointing to other parts of the site - how to link to the intervention page or to a search result and add a value to the search criteria (but possibly maintain values in the has from the url)
 * Creating link from a whole row instead of link to a text within a row
 
