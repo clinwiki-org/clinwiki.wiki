@@ -34,8 +34,8 @@ Functions implemented:
 * Text
 * * {{$LEFT field count}} ex {{$Left briefTitle 9}} "Long Term Follow-up" => "Long Term"
 * * {{$RIGHT field count}} ex {{$RIGHT briefTitle 9}} "Long Term Follow-up" => "Follow-up"
-* * {{$TRUNCATE field count}} ex {{$Left briefTitle 10}} "Long Term Follow-up" => "Long Term..." (where elispse contains ???)
-* * {{$FindAndReplace 'value to find' 'value to replace' field }} ex {{$FindAndReplace 'Recruiting' '✅ Recruiting' overallStatus }} - note single quotes are only unallowed character???
+* * {{$TRUNCATE field count}} ex {{$Left briefTitle 10}} "Long Term Follow-up" => "Long Term..." (where elispse contains "Follow-up" )
+* * {{$FindAndReplace 'value to find' 'value to replace' field }} ex {{$FindAndReplace 'Recruiting' '✅ Recruiting' overallStatus }} - note, single quotes OR double quotes are both allowed for the strings 
 
 Functions needed:
 * Is there a toolkit of text manipulation functions that we could adopt in full?
