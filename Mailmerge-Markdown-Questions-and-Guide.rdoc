@@ -17,7 +17,7 @@ Islands are a block of other react code that can be inserted.
 ==== Querystring  
 * {{querystring ALL}} will insert the entire current querystring  
 * {{querystring <name>}} will insert the value of the querystring parameter (ie for a querystring "/study/NCTID?sv=default&hash=kdhsykx" {{querystring hash}} will insert value "kdhsykx" in mailmerge )  
-Current supported values are: "hash", "siteURL", "pageURL"
+Current supported values are: "hash", "siteViewUrl", "pageViewUrl"
 
 
 
