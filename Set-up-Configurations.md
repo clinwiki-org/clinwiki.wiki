@@ -5,7 +5,6 @@ PAGE VIEW
 
 
 <wikipage></wikipage>
-
 `
 
 THEME 
