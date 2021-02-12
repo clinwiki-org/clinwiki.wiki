@@ -1,10 +1,11 @@
 PAGE VIEW 
 
-{{nctId}} 
-<navigation></navigation>
+`{{nctId}} `
+
+`<navigation></navigation>`
 
 
-<wikipage></wikipage>
+`<wikipage></wikipage>`
 
 
 THEME 
