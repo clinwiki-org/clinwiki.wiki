@@ -2,7 +2,9 @@ Guide to a template of Markdown for card view and study page:
 
 === Islands:
 Islands are a block of other react code that can be inserted. 
-==== Current Islands supported are:
+==== Currently Support Islands for two page types, Study and Search 
+
+=== Study
 * <Workflow></Workflow>  (to show a specific workflow, use the name="WF_ALS1" for example (<Workflow name="WF_ALS1"></Workflow>)
 * <Facility></Facility>  
 * <Wikipage name=WF_Name></Wikipage>  
@@ -13,6 +15,102 @@ Islands are a block of other react code that can be inserted.
 * <Expander header="Value to display in Expander, can include {{field}}"  collapsed=true>[any other content to contain in expander]</Expander>
 * <EditsHistory></EditsHistory>  shows the history of wiki edits
 
+=== Search
+* <agg id="0"></agg> * 
+
+The agg islands are created and configured under the AggIslands tab in the User Menu. (Note it is an admin feature)
+
+A single default island is created with the following config
+
+(({
+   "aggSublabel":null,
+   "autoSuggest":false,
+   "bucketKeyValuePairs":null,
+   "defaultToOpen":null,
+   "display":"STRING",
+   "displayName":"default",
+   "layout":"horizontal",
+   "maxCrumbs":null,
+   "name":"default",
+   "order":{
+      "sortKind":"key",
+      "desc":true
+   },
+   "preselected":{
+      "kind":"WHITELIST",
+      "values":[
+         
+      ]
+   },
+   "rangeEndLabel":null,
+   "rangeStartLabel":null,
+   "rank":null,
+   "showAllowMissing":null,
+   "showFilterToolbar":null,
+   "visibleOptions":{
+      "kind":"WHITELIST",
+      "values":[
+         
+      ]
+   },
+   "aggKind":"aggs"
+}))
+
+acceptable fields for display: 
+
+(({
+  BAR_CHART
+  CHECKBOX
+  CRUMBS_ONLY
+  DATE
+  DATE_RANGE
+  DROP_DOWN
+  GREATER_THAN_DROP_DOWN
+  GREATER_THAN_RANGE
+  LESS_THAN_DROP_DOWN
+  LESS_THAN_RANGE
+  LOCATION
+  MULTISELECT
+  NUMBER_RANGE
+  PIE_CHART
+  STAR
+  STRING
+}))
+
+acceptable fields for name: 
+(({
+  average_rating
+  browse_condition_mesh_terms
+  browse_interventions_mesh_terms
+  condtions
+  design_outcome_measures
+  expanded_access_type_treatment
+  facility_cities
+  facility_countries
+  facility_names
+  facility_states
+  first_received_results
+  interventions_mesh_terms
+  indexed_at
+  results_first_submitted_date
+  last_changed_date
+  last_update_posted_date
+  location
+  number_of_arms
+  number_of_groups
+  overall_status
+  phase
+  plan_to_share_ipd
+  rating_dimensions
+  reactions.kind
+  sponsors
+  start_date
+  study_type
+  study_views_count
+  why_stopped
+  wiki_page_edits.email
+  wiki_page_edits.created_at
+}))
 ===Other:
 ==== Querystring  
 * {{querystring ALL}} will insert the entire current querystring  
