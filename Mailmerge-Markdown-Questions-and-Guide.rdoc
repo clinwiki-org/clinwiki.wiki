@@ -16,9 +16,11 @@ Islands are a block of other react code that can be inserted.
 * <EditsHistory></EditsHistory>  shows the history of wiki edits
 
 === Search
-* <agg id="0"></agg> * 
+* <agg id="0"></agg> *
+* <searchwithin></searchwithin> 
 
-The agg islands are created and configured under the AggIslands tab in the User Menu. (Note it is an admin feature)
+
+*The agg islands are created and configured under the AggIslands tab in the User Menu. (Note it is an admin feature)
 
 
 ===Other:
