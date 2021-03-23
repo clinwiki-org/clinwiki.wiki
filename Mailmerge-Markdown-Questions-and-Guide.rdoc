@@ -17,7 +17,11 @@ Islands are a block of other react code that can be inserted.
 
 === Search
 * <agg id="0"></agg> *
-* <searchwithin></searchwithin> 
+* <searchwithin></searchwithin> - Search bar
+* <savesearch></savesearch> - Save Search/ Subscribe button
+* <csv></csv> - Download CSV button
+* <resultsort></resultsort> - result sort drop down
+* <resultloader></resultloader> - loader component indicates results loading
 
 
 *The agg islands are created and configured under the AggIslands tab in the User Menu. (Note it is an admin feature)
