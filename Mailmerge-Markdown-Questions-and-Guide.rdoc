@@ -7,7 +7,7 @@ Islands are a block of other react code that can be inserted.
 === Study
 * <Workflow></Workflow>  (to show a specific workflow, use the name="WF_ALS1" for example (<Workflow name="WF_ALS1"></Workflow>)
 * <Facility></Facility>  
-* <Wikipage name=WF_Name></Wikipage>  
+* <Wikipage></Wikipage>  
 * <Navigation></Navigation>  
 * <Back></Back>  
 * <Reactions></Reactions>  
