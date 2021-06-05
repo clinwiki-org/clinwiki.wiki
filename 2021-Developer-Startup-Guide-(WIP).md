@@ -6,7 +6,7 @@
 * Add .env vars to .env at /
 * Add .env vars to .env at /front/.env
 * (update later - docker, node, etc)
-* docker-compose build 
+* docker-compose build (currently takes about 15 min, but should be mainly avoidable in most situations save for deployments, but hopefully also optimizable)
 * docker-compose up
 * cd front
 * yarn
