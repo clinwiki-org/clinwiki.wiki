@@ -1,15 +1,15 @@
 # Quickstart
 
-###Download Repo
-###Install Global Dependencies
-###Add .env vars to .env at /
-###Add .env vars to .env at /front/.env
+### Download Repo
+### Install Global Dependencies
+### Add .env vars to .env at /
+### Add .env vars to .env at /front/.env
 (update later - docker, node, etc)
-###Docker-compose build 
-###Docker-compose up
-###cd front
-###yarn
-###yarn start (should serve front-end app at localhost://3000
+### Docker-compose build 
+### Docker-compose up
+### cd front
+### yarn
+### yarn start (should serve front-end app at localhost://3000
 
 
 ##Back Up DB instructions
