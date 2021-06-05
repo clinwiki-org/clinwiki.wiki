@@ -4,6 +4,9 @@
 * Download Repo
 * Install Global Dependencies 
   (need to update this, but need to make sure devs have docker, node, (others?) and correct env files)
+  * * Docker https://hub.docker.com/editions/community/docker-ce-desktop-mac
+  * * Node/npm https://treehouse.github.io/installation-guides/mac/node-mac.html
+  * * Yarn https://classic.yarnpkg.com/en/docs/install/#mac-stable
 * Add .env vars to .env at /
 * Add .env vars to .env at /front/.env
 * (update later - docker, node, etc)
