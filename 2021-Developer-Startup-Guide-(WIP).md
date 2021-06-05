@@ -1,24 +1,27 @@
 # Quickstart
 
-### Download Repo
-### Install Global Dependencies
-### Add .env vars to .env at /
-### Add .env vars to .env at /front/.env
-(update later - docker, node, etc)
-### Docker-compose build 
-### Docker-compose up
-### cd front
-### yarn
-### yarn start (should serve front-end app at localhost://3000
+
+* Download Repo
+* Install Global Dependencies
+* Add .env vars to .env at /
+* Add .env vars to .env at /front/.env
+* (update later - docker, node, etc)
+* docker-compose build 
+* docker-compose up
+* cd front
+* yarn
+* yarn start (should serve front-end app at localhost://3000
 
 
-##Back Up DB instructions
+## Back Up DB instructions
 (docker needs to be running to connect to clinwiki-db container)
-##Run
+
+Run
 		`Docker cp <file> clinwiki-db:/`
 		`docker exec -it clinwiki-db psql -U clinwiki clinwiki -f <file>`
 
-##IMPORT hasura_metadata file in local hasura console.
+
+IMPORT hasura_metadata file in local hasura console.
 
 (need to still solidify which db is backup, which metadata will correctly match relationships and schema)
 
