@@ -2,7 +2,8 @@
 
 
 * Download Repo
-* Install Global Dependencies
+* Install Global Dependencies 
+  (need to update this, but need to make sure devs have docker, node, (others?) and correct env files)
 * Add .env vars to .env at /
 * Add .env vars to .env at /front/.env
 * (update later - docker, node, etc)
