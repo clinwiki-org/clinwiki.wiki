@@ -25,7 +25,7 @@ IMPORT hasura_metadata file in local hasura console.
 
 (need to still solidify which db is backup, which metadata will correctly match relationships and schema)
 
-###Helpful commands for reindexing using old (but working mappings locally) 
+### Helpful commands for reindexing using old (but working mappings locally) 
 
 Either 
 
