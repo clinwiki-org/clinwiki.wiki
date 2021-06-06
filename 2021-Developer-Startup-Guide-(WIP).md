@@ -22,7 +22,7 @@
 
 Run
 		`Docker cp <file> clinwiki-db:/`
-		`docker exec -it clinwiki-db psql -U clinwiki clinwiki -f <file>`
+		`docker exec -it clinwiki-db psql -U clinwiki -d clinwiki -f <file>`
 
 
 IMPORT hasura_metadata file in local hasura console.
