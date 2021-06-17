@@ -16,7 +16,7 @@ A browser window will open. Login with your heroku account. You only need to do 
 Process
 After doing a pull request of the final version into the main branch, run the following:
 
-
+heroku git:remote -a clinwiki-node
 git checkout main
 git pull origin main
 git push heroku main
