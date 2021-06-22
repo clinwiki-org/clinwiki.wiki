@@ -1,4 +1,6 @@
-<pre><code>{
+<pre><code>
+PUT studies_production_20210614215132186
+{
 	"settings": {
 		"index": {
 			"max_ngram_diff": "49",
@@ -1077,5 +1079,5 @@
 		}
 	}
 
-
-}</code></pre>
+}
+</code></pre>
