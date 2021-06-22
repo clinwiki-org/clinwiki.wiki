@@ -22,7 +22,7 @@ After doing a pull request of the final version into the main branch, run the fo
 `git push heroku main`
 `heroku ps:scale worker=1`
 
-
+If you need to run the app with out the data-pipeline do not run the heroku ps:scale worker=1 line.
 
 
 This pushes the code which Heroku builds and then runs the command in the Procfile in the root of the git repo. There should be two processes being run: A worker and a web. The worker process is the data pipeline and web is the node/express server.
@@ -32,7 +32,7 @@ Confirmation
 Run the following:
 
 
-heroku logs --tail
+`heroku logs --tail`
 
 
 You should see the ascii clinwiki log in the logs and no errors in the worker thread.
