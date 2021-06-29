@@ -11,9 +11,10 @@ Headers Tab - Key: Content-Type Value: application/json
 Body - Choose raw from dropdown and JSON from second dropdown - 
 This is where query can be sent, for example: 
 
-`
+```
 {
    "query":{
+
       "bool":{
          "must":[
             {
@@ -52,7 +53,9 @@ This is where query can be sent, for example:
       }
    }
 }
-`
+
+
+```
 
 
 
