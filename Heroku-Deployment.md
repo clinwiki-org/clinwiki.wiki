@@ -24,6 +24,8 @@ After doing a pull request of the final version into the main branch, run the fo
 
 If you need to run the app with out the data-pipeline do not run the heroku ps:scale worker=1 line.
 
+If you get an error that the remote is ahead of your current branch you need to either force push or pull main into your current branch with `git pull heroku main` which will pull the current branch into your branch
+
 
 This pushes the code which Heroku builds and then runs the command in the Procfile in the root of the git repo. There should be two processes being run: A worker and a web. The worker process is the data pipeline and web is the node/express server.
 
