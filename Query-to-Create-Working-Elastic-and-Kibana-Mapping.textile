@@ -3,7 +3,7 @@ To create a new index with the correct mapping that our elastic query can read f
 For development change studies_production_20210614215132186 to just studies_development and then run the query below. 
 
 <pre><code>
-PUT studies_production_production_20210614215132186
+PUT studies_production_20210614215132186
 {
 	"settings": {
 		"index": {
