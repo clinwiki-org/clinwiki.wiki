@@ -1,4 +1,4 @@
-To apply the Infinite Scrolling to the search Study page, we need to update the page_views template. We put everything that requires the infinite scroll into an attribute calls "template" inside the "<studyinfinitescroll>" variable.
+To apply the Infinite Scrolling to the search Study page, we need to update the page_views template. We put everything that requires the infinite scroll into an attribute calls "template" inside the `<studyinfinitescroll>` variable.
 
 In Hasura, public => page_views, we edit the row for template with site_id = '6', id = '47', title = 'cards', simply just copy the codes below:
 
