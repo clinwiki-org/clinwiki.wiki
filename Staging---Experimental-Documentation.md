@@ -2,16 +2,16 @@ Pick one of the ssh commands below to access the code base of staging/experiment
 
 `ssh clinwiki@staging.clinwiki.org` or `ssh clinwiki@experimental.clinwiki.org`
 
-`cd clinwiki`
+* `cd clinwiki`
 
-`docker-compose stop`
+* `docker-compose stop`
 
-`git status`
+* `git status`
 
-`git pull origin develop`
+* `git pull origin develop`
 
-`docker ps`
+* `docker ps`
 
-`docker-compose build`
+* `docker-compose build`
 
-`docker-compose up` 
+* `docker-compose up` 
