@@ -15,7 +15,7 @@ Islands are a block of other react code that can be inserted.
 * <Expander header="Value to display in Expander, can include {{field}}"  collapsed=true>[any other content to contain in expander]</Expander>
 * <EditsHistory></EditsHistory>  shows the history of wiki edits
 * prev/next sample
-<a class="btn prev-btn" href={{previousStudy}}?hash={{querystring hash}}&pv={querystring pageViewUrl}}><i class="fa fa-arrow-circle-left fa-2x">&nbsp;Previous </a> <a class="btn next-btn" href={{nextStudy}}?hash={{querystring hash}}&pv={querystring pageViewUrl}}><i class="fa fa-arrow-circle-right fa-2x">&nbsp;Next </a>
+<a class="btn prev-btn" href={{previousStudy}}?hash={{querystring hash}}&pv={{querystring pageViewUrl}}><i class="fa fa-arrow-circle-left fa-2x">&nbsp;Previous </a> <a class="btn next-btn" href={{nextStudy}}?hash={{querystring hash}}&pv={{querystring pageViewUrl}}><i class="fa fa-arrow-circle-right fa-2x">&nbsp;Next </a>
 
 === Search
 * <agg id="0"></agg> *
