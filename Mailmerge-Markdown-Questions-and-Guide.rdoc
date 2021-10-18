@@ -14,6 +14,7 @@ Islands are a block of other react code that can be inserted.
 * <Reviews></Reviews>  
 * <Expander header="Value to display in Expander, can include {{field}}"  collapsed=true>[any other content to contain in expander]</Expander>
 * <EditsHistory></EditsHistory>  shows the history of wiki edits
+* prev/next sample
 
 === Search
 * <agg id="0"></agg> *
